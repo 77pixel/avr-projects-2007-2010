@@ -6,7 +6,7 @@ A colour display driver for the Siemens S65 screen written in AVR assembly, late
 
 ![Siemens S65 display driver in assembly](https://77pixel.github.io/assets/img/electronics/graph.jpg)
 
-An unused S65 screen from the same years, still in its frame. The label on the back reads LS020B8UD06, the LS020 version of the panel.
+An unused S65 screen from the same years, still in its frame. The label on the back reads LS020B8UD06, the LS020 version of the panel. The S65 shipped with panels from different makers (LS020, LPH88, L2F50), and each needs its own initialisation sequence; my other screen was a different version than this one.
 
 <img src="https://77pixel.github.io/assets/img/electronics/s65_front.jpg" width="240" alt="Unused S65 display, front"> <img src="https://77pixel.github.io/assets/img/electronics/s65_back.jpg" width="230" alt="Unused S65 display, back">
 
