@@ -18,6 +18,7 @@ Source code and board designs from the microcontroller projects I built after ho
 | [Weather station, version 2](10-weather-station-v2-2010/) | 2008–2010 | ATmega32 (SMD), BASCOM |
 | [C with an assembly display driver](11-c-and-assembly-s65-2009-2010/) | November 2009 – May 2010 | ATmega, avr-gcc, AVR assembly |
 | [Ultrasonic sonar](12-ultrasonic-sonar-2008-2009/) | 2008–2009 | ATmega, C, EAGLE (TL074) |
+| [H-bridge motor driver](13-h-bridge-2007/) | August 2007 | ATmega8, BASCOM, discrete transistors |
 
 ## About this archive
 
